@@ -1,6 +1,6 @@
 # Take care
 
-I created this app as a part of [Google EU Scholarship - Android Development for Beginners](https://www.udacity.com/google-scholarships).
+I created this app as a part of [Google EU Scholarship - Android Development for Beginners](https://www.udacity.com/google-scholarships). It was my second project - a self-help score keeper.
 
 During this time I documented all my progress on Udacity's forum. The forum will be closed after the scholarship's over, so ************I decided to publish my posts here for future reference************.
 
